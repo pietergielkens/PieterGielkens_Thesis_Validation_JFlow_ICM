@@ -1,0 +1,43 @@
+C:\Users\piete\PycharmProjects\PythonProject\.venv\Scripts\python.exe C:\MasterThesis\Brugge\flood_validation\validation_brugge_continuous.py 
+ICM: C:\MasterThesis\Brugge\flood_validation\flood_validation_T0010_current_2016\ICM_raster2m_T0010_current_2016.tif
+JFlow: C:\MasterThesis\Brugge\flood_validation\flood_validation_T0010_current_2016\JFlow_T0010_current_2016_Brugge.tif
+Scatter: C:\MasterThesis\Brugge\flood_validation\flood_validation_T0010_current_2016\scatter_T0010_Brugge_common_flooded.png
+ICM shape: (1600, 1575)
+ICM CRS: EPSG:31370
+JFlow raster shape: (1600, 1575)
+JFlow CRS: EPSG:31370
+Reprojected JFlow raster shape (should match ICM): (1600, 1575)
+Valid overlapping pixels (before flood filter): 2068
+Pixels after applying ICM max depth filter: 2068
+Flood threshold: 0.02 m
+Max depth considered: 2.0 m
+Pixels with flooding in BOTH maps within depth window: 1942
+
+=== Basic stats on common flooded cells ===
+OBS (JFlow) - min: 0.0783, max: 0.3953, mean: 0.1723
+SIM (ICM)   - min: 0.0200, max: 0.3780, mean: 0.1306
+
+=== Continuous Validation Results for Brugge (T10)
+=== Only cells flooded in BOTH maps (depth >= threshold, within depth window) ===
+RMSE   : 0.1004 m
+nRMSE  : 0.5824 [-]
+rRMSE  : 0.5619 [-]
+rBIAS  : -0.2418 [-]
+NSE    : -3.1210 [-]
+KGE    : -0.4778 [-]
+
+=== Binary Extent Validation (Brugge, T0010)
+Flood threshold: 0.020 m
+TP: 1942, FP: 0, FN: 126, TN: 0
+Precision : 1.0000 [-]
+Recall    : 0.9391 [-]
+F1-score  : 0.9686 [-]
+CSI       : 0.9391 [-]
+Extent BIAS : 0.9391 [-]  (>1 overprediction, <1 underprediction)
+Observed flooded area    : 8272.0 m² (0.83 ha)
+Model flooded area       : 7768.0 m² (0.78 ha)
+Area difference (mod-obs): -504.0 m² (-0.05 ha)
+
+Scatterplot saved to: C:\MasterThesis\Brugge\flood_validation\flood_validation_T0010_current_2016\scatter_T0010_Brugge_common_flooded.png
+
+Process finished with exit code 0
